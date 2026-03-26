@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Data Analyst with several projects to share.
+
 <!--
 **lwilli25/lwilli25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
